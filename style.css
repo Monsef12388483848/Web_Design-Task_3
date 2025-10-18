@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: hsl(233, 47%, 7%);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: hsl(244, 38%, 16%);
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 800px;
+}
+
+.text {
+  padding: 40px;
+  flex: 1;
+}
+
+.text h1 {
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 15px;
+}
+
+.text p {
+  color: hsla(0, 0%, 100%, 0.6);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats h2 {
+  color: white;
+  font-size: 20px;
+}
+
+.stats span {
+  color: hsla(0, 0%, 100%, 0.6);
+  font-size: 12px;
+}
+
+.image {
+  flex: 1;
+  background: linear-gradient(
+      rgba(170, 92, 219, 0.5),
+      rgba(170, 92, 219, 0.5)
+    ),
+    url('./images/image-header-desktop.jpg') center/cover;
+}
